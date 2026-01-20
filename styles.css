@@ -6,7 +6,7 @@
         }
         header{
             height: 12vh;
-            padding: 30px 70px;
+            padding: 10px 40px;
             background: linear-gradient(90deg, #161E54, #5D79D3);
             display: flex;
             align-items: center;
@@ -18,9 +18,9 @@
         #logo{
             border-radius: 10px;
             margin-top: 10px;
-            padding-top: 20px;
+            padding-top: 30px;
             width: 150px;
-            height: 190px
+            height: 160px
         }
         .nav-link{
             color: white;
@@ -62,25 +62,23 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 0px 70px;
+            padding: 0px 50px;
             height: 88vh;
         }
         .left-hero-section{
             width: 50%;
             color: whitesmoke;
         }
-        #hero.heading{
+        #hero-heading{
             color: aliceblue;
-            font-size: 40px;
-            font-weight: bold;
-            padding: 12px;
-            margin-left: 8px;
-            width: 20px;
+            font-size: 14px;
+            padding: 8px 14px;
+            display: inline-block;
             border-radius: 10px;
         }
         h1{
             color: #E8FFF8;
-            font-size: 60px;
+            font-size: 50px;
             font-weight: bold;
             padding: 12px;
         }
@@ -91,8 +89,7 @@
         }
         #hero-para{
             font-family: 'Lucida Sans';
-            max-width: 550px;
-            line-height: 1.7;
+            line-height: 1.0;
         }
         #hero-btn{
             background: linear-gradient(90deg, #161E54, #5D79D3);
@@ -112,55 +109,61 @@
         }
         #hero-img{
             border-radius: 10px;
-            width: 400px;
-            height: 400px;
+            width: 350px;
+            height: 350px;
         }
         .services-section{
             height: auto;
             width: 100%;
             background-color: rgb(245, 247, 255);
-            padding: 50px;
+            padding: 80px 0px;
         }
         .services-section h1{
             color:#161E54;
             text-align: center;
-            font-size: 60px;
-            margin: 30px 0px;
+            font-size: 50px;
+            margin: 9px 0px;
+            margin-top: 0;
+            position: relative;
+            padding-bottom: 20px;
         }
         .service-container{
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 100px;
+            gap: 40px;
             height: 80%;
             width: 80%;
             margin: auto;
+            padding-right: 20px;
+            padding-left: 20px;
         }
         .service{
             background-color: white;
             padding: 30px;
-            width: 800px;
+            width: 600px;
             height: 60%;
-            border-radius: 10px;
+            border-radius: 9px;
             text-align: center;
             justify-content: center;
         }
         .service h1{
             color: #071952;
-            font-size: 30px;
+            font-size: 20px;
             padding: 10px 0px;
         }
         .service p{
             color: black;
             font-size: 15px;
             padding: 15px 0px;
+            font-family: 'Lucida Sans';
         }
         .service button{
             border: none;
-            width: 120px;
+            width: 130px;
             color: white;
             border-radius: 10px;
-            padding: 17px 17px;
+            padding: 11px 11px;
             margin-top: 15px;
             font-family: serif;
             background: linear-gradient(90deg, #161E54, #5D79D3);
@@ -170,18 +173,13 @@
             cursor: pointer;
         }
         .footer{
-            height: 20vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
             width: 100%;
             background-color: rgb(93, 121, 211);
-            padding: 20px;
         }
         .footer-section h2{
             color: rgb(26, 26, 130);
-            font-size: 30px;
-            padding: 10px 0px;
+            font-size: 28px;
+            margin-bottom: 15px;
         }
         .footer-section{
             font-size: 25px;
@@ -192,87 +190,75 @@
         }
         img{
             margin: 15px 10px;
-            flex-direction: row;
             border-radius: 10px;
         }
         .footer-main-section{
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
-            width: 100%;
-            padding: 60px 100px;
-            gap: 100px;
+            padding: 60px 30px;
+            gap: 30px;
             background: linear-gradient(90deg, #161E54, #5D79D3);
+            flex-wrap: wrap;
         }
-        .footer-about{
-            color: rgb(208, 225, 255);
-            width: 300px;
-        }
-        .about{
-            font-size: 28px;
-            margin-bottom: 15px;
-            color: rgb(208, 225, 255);
-        }
-        p{
-            font-size: 16px;
-            color: rgb(220, 220, 220);
-            line-height: 1.6;
-            max-width: 280px;
-        }
+        .footer-about,
         .footer-contact{
-            color: rgb(208, 225, 255);
-            width: 300px;
-        }
-        .contact{
-            font-size: 28px;
-            margin-bottom: 15px;
-            color: rgb(208, 225, 255);
-        }
-        p{
-            font-size: 16px;
+            max-width: 300px;
             color: #EAF0FF;
+        }
+
+        .footer-about h2,
+        .footer-contact h2{
+            font-size: 26px;
+            margin-bottom: 15px;
+            color: #EAF0FF;
+        }
+
+        .footer-about p,
+        .footer-contact p{
+            font-size: 15px;
             line-height: 1.6;
-            max-width: 280px;
+            color: #DCE3FF;
         }
-        .sign-in-section{
-            background: linear-gradient(90deg, #EAF0FF, #C9D9FF);
-            color: #1E2A78;
-            font-size: 20px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: space-around;
-            height: 40;
-            width: 50%;
-            text-align: center;
-            padding: 30px;
-            margin: 40px 40px;
-            margin-left: 350px;
-        }
-        #nav-btn{
-            background: linear-gradient(135deg, #1E2A78, #6791e5);
-            color: #FFFFFF;
-            border: none;
-            padding: 15px 30px;
-            border-radius: 8px;
-            font-size: 18px;
-        }
-        #nav-btn:hover{
-            background-color: rgb(188, 203, 255);
-            cursor: pointer;
-        }
-        .footer-bottom{
+    .sign-in-section{
+        background: linear-gradient(90deg, #EAF0FF, #C9D9FF);
+        color: #1E2A78;
+        border-radius: 12px;
+        padding: 20px 25px;
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        gap: 9px;
+        max-width: 600px;
+    }
+    #privacy-heading{
+        font-size: 20px;
+        font-weight: bold;
+    }
+    #nav-btn{
+        background: linear-gradient(135deg, #1E2A78, #6791e5);
+        color: #fff;
+        border: none;
+        padding: 14px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    #nav-btn:hover{
+        opacity: 0.9;
+    }
+    .footer-bottom{
         width: 100%;
         background-color: rgb(93, 121, 211);
         display: flex;
         justify-content: center;
         align-items: center;
         padding-right: 1px;
-        }
-        .footer-bottom p{
+    }
+    .footer-bottom p{
             color: white;
             padding: 15px 0px;
             margin: 0;        
             text-align: center;
             white-space: nowrap;
-        }
+    }
